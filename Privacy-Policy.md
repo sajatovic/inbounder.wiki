@@ -43,4 +43,4 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 If you have any questions or feedback regarding this Privacy Policy, please contact us:
 
-⚬ Email: support@inbounder.app
+⚬ Email: mark@intellirush.com
